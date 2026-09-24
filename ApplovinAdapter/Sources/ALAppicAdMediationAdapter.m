@@ -100,11 +100,11 @@ typedef void (^ALcompletionHandlerBlock)(MAAdapterInitializationStatus, NSString
 
 + (NSString *)networkName
 {
-    return @"APSDK_Test"; // 要和后台 Custom Network Name 一致
+    return @"APSDK"; // 要和后台 Custom Network Name 一致
 }
 - (NSString *)networkName
 {
-    return @"APSDK_Test"; // 要和后台 Custom Network Name 一致
+    return @"APSDK"; // 要和后台 Custom Network Name 一致
 }
 
 - (NSString *)SDKVersion
